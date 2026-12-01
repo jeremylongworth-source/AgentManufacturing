@@ -76,3 +76,5 @@ The initial development roadmap is complete for its documented scope. Remaining 
 AgentManufacturing is licensed under [MIT](LICENSE). Third-party references retain their own rights; citation does not grant permission to reproduce protected standards or other source material.
 
 You can support the maintainer through [GitHub Sponsors](https://github.com/sponsors/jeremylongworth-source).
+
+Part of the [PMGate ecosystem](https://pmgate.ai/).

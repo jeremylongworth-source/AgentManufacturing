@@ -23,3 +23,7 @@
 - [Contributing and Maintenance](Contributing-and-Maintenance)
 - [Roadmap and Release Status](Roadmap-and-Release-Status)
 - [License and Support](License-and-Support)
+
+### Support the project
+
+- [Sponsor AgentManufacturing](https://github.com/sponsors/jeremylongworth-source)

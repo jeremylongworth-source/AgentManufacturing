@@ -1,54 +1,41 @@
 # Getting Started
 
-This page is for contributors and reviewers who want a local, repeatable check of the repository.
+Start with an offline, low-risk task and synthetic inputs. AgentManufacturing
+is a public development library; neither resolving a skill nor passing
+repository tests establishes live operating readiness.
 
-## Outcome
+## Watch a worked example
 
-By the end, you will have a checkout that resolves its canonical references and passes the public-readiness and structural validators.
+[**Your Factory Is Running Slowly. But Where Is the Real Bottleneck?**](https://www.youtube.com/watch?v=5mUMkIy8JlM)
+follows a fictional three-station line. Use it to compare machine capacity,
+throughput, and waiting inventory, not to infer a real factory’s root cause.
 
-## Prerequisites
+Read the [bottleneck skill](https://github.com/jeremylongworth-source/AgentManufacturing/blob/main/skills/family-01-fundamentals/identify-manufacturing-bottleneck/SKILL.md).
+On a synthetic case, ask for candidate constraints, evidence for and against
+each, and missing data to collect. Keep any operating change outside the exercise.
 
-- Git
-- Python 3.11 or newer
-- PowerShell, Bash, or an equivalent shell
+## Resolve and review a workflow
 
-## Install and validate
+With Git and Python available, clone the repository and run:
 
 ```bash
 git clone https://github.com/jeremylongworth-source/AgentManufacturing.git
 cd AgentManufacturing
-python scripts/validate-public-readiness.py --require-ready
+python scripts/resolve-skillset.py production-planner horizon-plan
+```
+
+A `REFERENCES_RESOLVED` result lists canonical files to inspect. Read the
+selected `SKILL.md` files and only the references needed for the job.
+This is not an agent installer. Use [Using a Skill](Using-a-Skill) to decide
+what evidence and human review the task needs.
+
+## Run repository checks
+
+```bash
 python scripts/validate-all.py
+python scripts/validate-public-readiness.py --require-ready
 ```
 
-The expected full-gate result is:
-
-```text
-PASS: all 32 repository validators completed.
-```
-
-## Resolve a skill reference
-
-```bash
-python scripts/resolve-skill.py --skill takt-time-calculation
-```
-
-The resolver should report `REFERENCES_RESOLVED`. A resolved reference is a routing result, not an authorization to perform the work.
-
-## Inspect sector coverage
-
-```bash
-python scripts/inspect-sector-coverage.py
-python scripts/validate-sector-coverage.py
-```
-
-## You are finished when
-
-- both repository commands pass;
-- references resolve to canonical paths;
-- source freshness and missing evidence remain visible; and
-- you understand the qualified-review boundary for the work.
-
-## If a check fails
-
-Read the first failing validator output, inspect the referenced fixture or package metadata, and rerun the focused validator before rerunning the full gate. See [FAQ and Troubleshooting](FAQ-and-Troubleshooting) for common causes.
+These are repository checks, not independent model trials or a production
+approval. For failures, use [FAQ and Troubleshooting](FAQ-and-Troubleshooting);
+for covered and planned sectors, see [Sector Specializations](Sector-Specializations).

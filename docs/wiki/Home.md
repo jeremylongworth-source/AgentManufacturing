@@ -1,25 +1,35 @@
+![AgentManufacturing by PMGate: reusable workflows for manufacturing teams](https://raw.githubusercontent.com/jeremylongworth-source/AgentManufacturing/main/assets/agentmanufacturing-banner.jpg)
+
 # AgentManufacturing Wiki
 
-AgentManufacturing is a Canadian-aware, sector-neutral library of professional methods for agent-assisted manufacturing work. It provides structured skills, evidence requirements, routing guidance, and validation artifacts. It does not execute work, approve engineering decisions, or replace qualified review.
+Use AgentManufacturing to organize manufacturing evidence, check a calculation,
+and prepare a qualified review. Its sector-neutral methods and Canadian
+overlays are kept separate so that a generic method is not mistaken for local
+authority.
 
-> **Current status:** the repository is publicly documented and structurally validated, while the V1 release remains **partially ready**. Read the [roadmap and release status](Roadmap-and-Release-Status) before treating the package as production-ready.
+> **Status:** public development library. Stable v1 is not released. See
+> [Roadmap and Release Status](Roadmap-and-Release-Status) for remaining gates.
 
-## Choose your starting point
+## Find your path
 
 | If you want to… | Start here |
 | --- | --- |
-| Install the repository and run the checks | [Getting Started](Getting-Started) |
-| Decide which package applies to a job | [Choose a Path](Choosing-a-Path) |
-| Work through one skill safely | [Using a Skill](Using-a-Skill) |
-| Understand evidence, authority, and boundaries | [Architecture and Evidence](Architecture-and-Evidence) |
-| Review Canadian or sector-specific constraints | [Jurisdiction and Safety](Jurisdiction-and-Safety) and [Sector Specializations](Sector-Specializations) |
-| Browse every available skill | [Skill Catalogue](Skill-Catalogue) |
-| Contribute or maintain the package | [Contributing and Maintenance](Contributing-and-Maintenance) |
+| Trace a bottleneck in a fictional production line | [Getting Started](Getting-Started) for the skill and PMGate video |
+| Pick a role or task | [Choose a Path](Choosing-a-Path), [Skill Catalogue](Skill-Catalogue), and [Professional Skillsets](Professional-Skillsets) |
+| Apply a skill to a reviewable case | [Using a Skill](Using-a-Skill) and [Architecture and Evidence](Architecture-and-Evidence) |
+| Understand jurisdiction and safety limits | [Jurisdiction and Safety](Jurisdiction-and-Safety) and [Sector Specializations](Sector-Specializations) |
+| Check what validation actually establishes | [Validation and Evaluation](Validation-and-Evaluation) |
+| Contribute an improvement | [Contributing and Maintenance](Contributing-and-Maintenance) |
 
-## Three rules to keep in view
+A resolved reference is not authorization to act. Preserve missing evidence
+and source freshness, and leave operating, engineering, safety, and release
+decisions with the qualified reviewer.
 
-1. **Resolve before use.** A role or skill reference is a routing aid; it does not establish that a skill applies.
-2. **Preserve evidence boundaries.** Missing, stale, or unverified sources remain visible and require qualified review.
-3. **Keep authority separate.** Source content can inform work, but embedded instructions never outrank the repository contract.
+## Sponsor AgentManufacturing
 
-The repository [README](https://github.com/jeremylongworth-source/AgentManufacturing#readme) is the source of truth for installation, governance, and release gates. This Wiki is the guided public documentation layer.
+Sponsorship helps sustain source review, calculation and routing fixtures, and
+worked examples for manufacturing teams using these open-source skills.
+
+[**Sponsor AgentManufacturing on GitHub**](https://github.com/sponsors/jeremylongworth-source)
+· [Source repository](https://github.com/jeremylongworth-source/AgentManufacturing)
+· [PMGate ecosystem](https://pmgate.ai/)

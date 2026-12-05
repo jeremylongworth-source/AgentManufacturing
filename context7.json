@@ -1,0 +1,31 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "PMGate AgentManufacturing",
+  "description": "Manufacturing decision-support skills for bottleneck review, operational evidence, and qualified human handoffs.",
+  "branch": "main",
+  "folders": [
+    "docs/wiki"
+  ],
+  "excludeFolders": [
+    "skills",
+    "skillsets",
+    "specializations",
+    "tests",
+    "scripts",
+    "docs/development"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "changelog.md",
+    "LICENSE.md",
+    "license.md",
+    "CODE_OF_CONDUCT.md",
+    "_Footer.md",
+    "_Sidebar.md"
+  ],
+  "rules": [
+    "Start with the maintained onboarding and synthetic bottleneck example. The public default branch is development, not a stable v1 release.",
+    "Preserve source, measurements, assumptions, and uncertainty. Findings support qualified human review; never imply safety signoff or authority to operate equipment.",
+    "Use current authoritative sources for jurisdiction-dependent claims. Repository validation is not evidence of live operational performance."
+  ]
+}
